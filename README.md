@@ -10,7 +10,7 @@ Creating this **Login Page Repo** for brushing up my **React** and **CSS** skill
 
 1. **Clone the repo locally**
 
-   git clone https://github.com/your-username/login-page-repo.git
+   git clone https://github.com/Deepak9910/LoginPage.git
 
 2. **Navigate into the project folder**
 
